@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f4f4f4;
+    color: #222;
+}
+
+/* ----- HEADER ----- */
+header img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ----- NAV MENU ----- */
+nav {
+    background: rgb(86, 16, 16);
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px 0;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+nav ul li a:hover {
+    background: rgb(120, 25, 25);
+    transform: scale(1.05);
+}
+
+/* ----- MAIN CONTENT ----- */
+article {
+    padding: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ----- LANDING / INICIO ----- */
+.landing .hero {
+    text-align: center;
+    padding: 30px 10px 10px;
+}
+.landing .hero h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+.landing .hero .subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #555;
+}
+.landing .cta-group {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+.landing .highlights {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+.landing .card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.landing .about {
+    margin-top: 30px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.landing .features {
+    margin-top: 10px;
+    padding-left: 18px;
+}
+
+/* ----- CONTACTANOS ----- */
+.contact .contact-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.contact .profile {
+    display: flex;
+    justify-content: center;
+}
+.contact .profile-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    width: 100%;
+    max-width: 680px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.contact .role, .contact .university {
+    color: #555;
+}
+.contact .contact-info {
+    margin-top: 10px;
+}
+.contact .contact-actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+}
+
+/* ----- FOOTER ----- */
+footer {
+    margin-top: 50px;
+    background-color: rgb(86, 16, 16);
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+}
+
+/* ----- TEXT UTILS ----- */
+.texto {
+    font-size: 17px;
+    line-height: 1.5;
+    color: black;
+}
+
+/* ----- RESPONSIVE ----- */
+
+/* Para tablets */
+@media (max-width: 900px) {
+    nav ul {
+        gap: 20px;
+    }
+
+    nav ul li a {
+        padding: 10px;
+        font-size: 16px;
+    }
+}
+
+/* Para celulares */
+@media (max-width: 600px) {
+
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+        text-align: center;
+    }
+
+    nav ul li a {
+        width: 100%;
+        padding: 12px 0;
+        border-radius: 0;
+    }
+
+    article {
+        padding: 20px;
+    }
+
+    .landing .highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .contact .contact-actions {
+        flex-direction: column;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
